@@ -1,0 +1,7 @@
+{
+  "name": "Plug N Go",
+  "description": "AI-powered EV discovery platform tackling range anxiety in India with real-time data and impact-driven insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
